@@ -1,12 +1,12 @@
 <div align="center">
 
-<!-- Grand Monochrome Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:111113,100:09090b&height=260&section=header&text=Yaswanth%20Babu&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20AI%20Full-Stack%20Engineer%20%C2%B7%20Bangalore&descSize=16&descAlignY=62&descColor=a1a1aa&animation=fadeIn" width="100%" alt="Yaswanth Babu" />
+<br/>
+
+<h1>Yaswanth Babu</h1>
+<p><code>Backend & AI Full-Stack Engineer · Bangalore</code></p>
 
 <!-- Dynamic Role Line -->
-<a href="https://yaswanth-babu.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=18&duration=2600&pause=1000&color=FFFFFF&center=true&vCenter=true&width=640&lines=Backend+Systems+%C2%B7+Applied+AI+%C2%B7+Full-Stack+Engineering;Architecting+high-performance+APIs+%26+LLM+workflows;Turning+complex+problems+into+production+software" alt="Role Typing" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=18&duration=2600&pause=1000&color=FFFFFF&center=true&vCenter=true&width=640&lines=Backend+Systems+%C2%B7+Applied+AI+%C2%B7+Full-Stack+Engineering;Architecting+high-performance+APIs+%26+LLM+workflows;Turning+complex+problems+into+production+software" alt="" />
 
 <br/><br/>
 
@@ -93,7 +93,5 @@
 <sub>— Bhagavad Gita 2.47</sub>
 
 <br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:111113,100:000000&height=100&section=footer" width="100%" alt="Footer" />
 
 </div>
